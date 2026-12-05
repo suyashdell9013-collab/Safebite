@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advisor | SafeBite</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&display=swap" rel="stylesheet">
+<script src="theme.js"></script><link rel="stylesheet" href="style.css"></head>
+<body><div id="top"></div><div class="wrap page"><h2>Meal advisor</h2><p class="lede">Choose what you avoid, then tap dishes to build a plate.</p><br>
+<div class="grid"><div class="stack"><div class="card"><h3>I avoid</h3><div class="chips" id="chips"></div>
+<div class="sw"><button id="strict" aria-pressed="false" aria-label="Severe allergy mode"></button><span>Severe allergy mode: traces and cross-reactions count as unsafe.</span></div></div>
+<div class="card"><h3>Menu options</h3><div class="chips"><button class="chip" data-cat="all" aria-pressed="true">All</button><button class="chip" data-cat="breakfast" aria-pressed="false">Breakfast</button><button class="chip" data-cat="starter" aria-pressed="false">Starters</button><button class="chip" data-cat="main" aria-pressed="false">Mains</button><button class="chip" data-cat="dessert" aria-pressed="false">Desserts</button></div>
+<div class="sw"><button id="veg" aria-pressed="false" aria-label="Vegetarian only"></button><span>Vegetarian only (no meat, fish or egg)</span></div>
+<div class="btns" style="margin:12px 0 0"><button class="btn" id="rand" style="border:0;cursor:pointer">🎲 Surprise me with a safe dish</button></div><div class="sw"><button id="hide" aria-pressed="false" aria-label="Hide unsafe dishes"></button><span>Hide dishes I should avoid</span></div></div></div>
+<div><div class="sum"><span class="big" id="sumTitle">Your plate</span><span class="pills" id="pills"></span></div><div class="meter"><i id="mfill"></i></div><p class="note" id="mtxt" style="margin:0 0 14px">Add dishes to see your plate’s safety.</p><div class="dishes" id="dishes"></div>
+<p class="note">Solid ring is safe, dashed is caution, crossed out is unsafe.</p></div><div class="card insp" id="insp"></div></div></div><div id="foot"></div><script src="common.js"></script><script src="kb.js"></script><script src="engine.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | SafeBite</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&display=swap" rel="stylesheet">
+<script src="theme.js"></script><link rel="stylesheet" href="style.css"></head>
+<body><div id="top"></div>
+<div class="wrap">
+<section class="hero"><h1>Eat without guessing.</h1>
+<p class="big" style="font-size:clamp(22px,3vw,32px);font-weight:600;margin-top:10px">Check a plate for <span class="g rot" id="rot">peanuts</span> in seconds.</p>
+<p class="lede">SafeBite is an allergy and meal safety advisor built on symbolic AI. It checks every dish against a knowledge base and shows the exact reasoning behind each verdict. (Psst: click anywhere here.)</p>
+<div class="btns"><a class="btn" href="advisor.html">Check a meal</a><a class="btn alt" href="menu.html">Browse dishes</a></div>
+<div class="stats"><div><b id="s1"></b>dishes</div><div><b id="s2"></b>inference rules</div><div><b id="s3"></b>known facts</div></div></section>
+<div class="three"><div class="card"><h3>Rules, not guesses</h3><p class="say">Every verdict comes from logic rules you can read, not a black box.</p></div>
+<div class="card"><h3>See the proof</h3><p class="say">Open any result to see the chain of facts and rules that produced it.</p></div>
+<div class="card"><h3>Safer swaps</h3><p class="say">When a dish is a problem, SafeBite suggests an ingredient to ask for instead.</p></div></div>
+
+<section class="sec reveal"><h2>Try it right here</h2><p class="lede">Tap the foods you avoid. The menu below re-checks itself instantly.</p>
+<div class="tiles" id="tiles"></div><p class="big" id="demoSum" style="font-size:22px;font-weight:700;margin-bottom:12px"></p>
+<div class="dishes" id="rings"></div><div class="btns"><a class="btn" href="advisor.html">Open the full advisor</a></div></section>
+
+<section class="sec reveal"><h2>How it works</h2><p class="lede">Three steps, all of them visible.</p>
+<div class="steps3"><div class="card"><h3>Represent</h3><p class="say">Dishes, ingredients and allergen links are written as logic facts, like has(prawn_malai_curry, prawns).</p></div>
+<div class="card"><h3>Infer</h3><p class="say">Rules chain facts together: prawns are a crustacean, a crustacean is a shellfish, so the dish contains shellfish.</p></div>
+<div class="card"><h3>Explain</h3><p class="say">Each conclusion keeps its proof, so you can open it and see exactly why a dish is safe, risky or unsafe.</p></div></div></section>
+
+<section class="sec reveal faq"><h2>Questions</h2>
+<details><summary>Is SafeBite medical advice?</summary><p>No. It is a teaching demo with a small knowledge base. Always confirm ingredients with the kitchen or the package.</p></details>
+<details><summary>What is symbolic AI?</summary><p>AI that reasons over explicit knowledge and rules, instead of learning patterns from data. Its answers can be traced step by step.</p></details>
+<details><summary>Why does it sometimes say “check” instead of “safe”?</summary><p>That means a cross-reaction or a possible trace was found. Severe allergy mode treats those as unsafe.</p></details>
+<details><summary>Can it learn new foods?</summary><p>You can teach it by adding facts to kb.js. The engine will use them straight away.</p></details></section>
+
+<section class="cta reveal"><h2>Ready to check your plate?</h2><p>It takes about ten seconds.</p><a class="btn" href="advisor.html">Start now</a></section>
+</div><div id="foot"></div>
+<script src="common.js"></script><script src="kb.js"></script><script src="engine.js"></script><script src="home.js"></script></body></html>

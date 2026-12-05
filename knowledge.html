@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knowledge lab | SafeBite</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&display=swap" rel="stylesheet">
+<script src="theme.js"></script><link rel="stylesheet" href="style.css"></head>
+<body><div id="top"></div><div class="wrap page"><h2>Knowledge lab</h2><p class="lede">The rules, the structure behind them, and a prover you can query.</p><br>
+<div class="kb"><div class="card"><h3>Rules (Horn clauses)</h3><p class="say">Applied repeatedly until nothing new can be derived.</p><div id="rules"></div></div>
+<div class="card"><h3>Facts and structure</h3><p class="say" id="counts"></p><ul><li>crustacean is a shellfish</li><li>mollusc is a shellfish</li></ul>
+<h3 style="font-size:16px;margin-top:14px">Cross-reactions</h3><ul id="cross"></ul><h3 style="font-size:16px;margin-top:14px">Safe swaps</h3><ul id="swaps"></ul></div></div><br>
+<div class="card"><h3>Ask the prover</h3><p class="say">Pick a dish and an allergen. The engine tries to prove the dish contains it.</p>
+<div class="lab"><select id="labDish" aria-label="Dish"></select><select id="labAl" aria-label="Allergen"></select><button class="btn" id="labGo" style="border:0;cursor:pointer">Prove it</button></div><div id="labOut"></div></div></div><div id="foot"></div><script src="common.js"></script><script src="kb.js"></script><script src="engine.js"></script><script src="knowledge.js"></script></body></html>
